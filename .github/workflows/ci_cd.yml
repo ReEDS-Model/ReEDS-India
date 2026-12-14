@@ -11,9 +11,9 @@ env:
   REDIS_HOST: reeds-india-us-west-2.kw8sl3.ng.0001.usw2.cache.amazonaws.com
   REDIS_PASSWORD: qJACs1J0apruOOJCggOtkjB4c
   REDIS_PORT: 6379
-  REEDS_SENDER: reeds-india@nrel.gov
+  REEDS_SENDER: reeds-india@nlr.gov
   REEDS_SUPERUSER: reedssuperuser
-  REEDS_SUPERUSER_EMAIL: reeds-india@nrel.gov
+  REEDS_SUPERUSER_EMAIL: reeds-india@nlr.gov
   REEDS_SUPERUSER_PASSWORD: j6A{bU//gB
   S3_BUCKET: reeds-india
   SAMPLE_KEY: sample_key

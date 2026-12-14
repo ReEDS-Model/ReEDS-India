@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2
         with: 
-          repository: NREL/india_modeling
+          repository: NLR/india_modeling
           token: ${{ secrets.INDIA_MODELING_UPDATE_TOKEN }}
           submodules: true
       - run: |

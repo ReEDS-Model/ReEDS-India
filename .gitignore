@@ -28,7 +28,7 @@ reeds_server/users_output/*
 225*/
 D_Augur/ErrorFile/
 gamslog.txt
-D_Augur/LDCfiles/NREL_Baseline_8760_load.pkl
+D_Augur/LDCfiles/NLR_Baseline_8760_load.pkl
 A_Inputs/inputs/generators/*-*-*-*.csv
 A_Inputs/inputs/fuels/*-*-*-*.csv
 A_Inputs/inputs/reserves/*-*-*-*.csv
